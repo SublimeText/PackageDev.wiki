@@ -9,7 +9,7 @@ The functionality was primarily intended for syntax definitions,
 but it can be used for color schemes and TextMate Preferences files alike.
 Even JSON files like menus can be converted to or from YAML.
 
-[legacy-syntax-background]: Legacy%20Syntax%20Definitions#background
+[legacy-syntax-background]: Legacy-Syntax-Definitions#background
 
 
 ## Build System: Convert to …
