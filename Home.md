@@ -47,7 +47,7 @@ The <kbd>Primary</kbd> key refers to
 and <kbd>Command</kbd> (<kbd>⌘</kbd>) on macOS.
 
 
-## Snippets And Completions
+## Completions
 
 JSON resource files have completions
 for each of their expected keys.
@@ -59,21 +59,28 @@ An example for build systems can be found below:
 
 ![Image with inserted completion](images/example-completed.png)
 
-Furthermore,
-most resource files
-have a snippet or two for sequence entries.
-The snippets can be triggered
-with `e` or `ee` (longer version).
 
-There are some extra snippets,
-like `ctx` for a context mapping in key bindings,
-`ec` and `eec` for an entry with children in menus,
-and `sep` for a separator in menus.
+## Snippets
+
+### General
+
+Most JSON resource files
+have a snippet or two for sequence entries.
+They can be triggered
+with <kbd>e</kbd> or <kbd>ee</kbd> (longer version).
+
+### Menu Snippets
+
+- <kbd>ec</kbd> and <kbd>eec</kbd> - Menu entry with the `children` key (over multiple lines)
+
+### Snippet Snippets
+
+- <kbd>snippet</kbd> - Base skeleton for a snippet file
 
 
 ## What's Next?
 
-Detailed feature descriptions
+Additional feature descriptions
 can be found in the sidebar.
 
 Resource files that don't have more than
