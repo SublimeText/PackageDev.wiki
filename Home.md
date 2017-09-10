@@ -47,6 +47,30 @@ The <kbd>Primary</kbd> key refers to
 and <kbd>Command</kbd> (<kbd>⌘</kbd>) on macOS.
 
 
+## Snippets And Completions
+
+JSON resource files have completions
+for each of their expected keys.
+They are completed both within the key string
+and in the bare mapping.
+An example for build systems can be found below:
+
+![Image with completions popup](images/example-completions.png)
+
+![Image with inserted completion](images/example-completed.png)
+
+Furthermore,
+most resource files
+have a snippet or two for sequence entries.
+The snippets can be triggered
+with `e` or `ee` (longer version).
+
+There are some extra snippets,
+like `ctx` for a context mapping in key bindings,
+`ec` and `eec` for an entry with children in menus,
+and `sep` for a separator in menus.
+
+
 ## What's Next?
 
 Detailed feature descriptions
@@ -58,4 +82,7 @@ snippets,
 completions
 and a command to create them
 do not get their own page.
-See [Creating a Package](Creating a Package) instead.
+
+To create an entirely new package
+with resource files,
+continue with [Creating a Package](Creating-a-Package).

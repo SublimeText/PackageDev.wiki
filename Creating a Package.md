@@ -28,15 +28,3 @@ open the Command Palette
 and search for <kbd>PackageDev: New</kbd>.
 
 ![Image with command palette entries](images/new-resource-file-palette.png)
-
-
-## Snippets
-
-Most resource files
-will have a few completions for the expected keys
-and a snippet or two for sequence entries.
-The snippets can be triggered with `e` or `ee`.
-
-Some have extra snippets,
-like `ctx` in key bindings
-and `sep` for menus.
