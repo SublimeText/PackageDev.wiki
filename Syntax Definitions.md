@@ -59,6 +59,34 @@ or tricks they developed.
 
 ### Syntax Definition Tips
 
+#### sregex Engine
+
+Sublime Text uses its custom sregex regular expression engine.
+This engine supports a subset of Onigurumas operations
+and is significantly faster,
+because it is non-backtracking.
+Thus, you should pay attention to using only expressions
+that are compatible with the custom engine.
+
+The regular expression constructs
+that sregex **doesn't** support are:
+
+- Look-behinds (`(?<=\s)`)
+- Possessive quantifiers (`(a|b)++`)
+- Atomic groups (`(?>a|ab)`)
+- Backtracking in sub-expressions
+
+To avoid having to use look-behinds,
+work with the context stack.
+
+Sublime Text provides a build system variant
+that checks whether all expressions
+in the currently active view
+are compatible with sregex
+and will point out those that aren't.
+Select *Build With: Syntax Test - Regex Compatibility*
+in the Command Palette.
+
 
 #### Scope Naming Conventions
 
