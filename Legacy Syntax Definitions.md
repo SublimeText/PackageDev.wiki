@@ -6,7 +6,7 @@ Sublime Text Syntax Definitions were *effectively* added in build 3092
 and are thus only available to Sublime Text 3.
 Unless you are targeting Sublime Text 2
 (or other software that uses TextMate Syntax Definitions),
-**you should not the TextMate format**.
+**you should use not the TextMate format**.
 The Sublime Text Syntax Definitions format is based on TextMate's
 and provides a superset of its capabilities
 while being easier to read and write,
