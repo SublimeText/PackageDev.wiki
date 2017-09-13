@@ -116,7 +116,7 @@ However, they are also useful
 for ensuring your syntax definitions works as you expect it to.
 Test-driven development has proven to be very useful here.
 
-See <!-- TODO where -->
+See [Syntax Tests](Syntax-Tests)
 for more information about writing tests.
 
 
