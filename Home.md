@@ -56,8 +56,13 @@ and in the bare mapping.
 An example for build systems can be found below:
 
 ![Image with completions popup](images/example-completions.png)
-
 ![Image with inserted completion](images/example-completed.png)
+
+TextMate Preferences files also have completions,
+e.g. like so:
+
+![Image with tmpref completions](images/tmprefs-completions.png)
+![Image with inserted tmpref completion](images/tmprefs-completed.png)
 
 
 ## Snippets
@@ -76,6 +81,10 @@ with <kbd>e</kbd> or <kbd>ee</kbd> (longer version).
 ### Snippet Snippets
 
 - <kbd>snippet</kbd> - Base skeleton for a snippet file
+
+### Property Lists
+
+- <kbd>plist</kbd> - Base skeleton for a Property List
 
 
 ## What's Next?
