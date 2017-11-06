@@ -6,6 +6,7 @@ General topics:
 
 Resource-specific:
 
+- [Color Schemes](Color-Schemes)
 - [Settings](Settings)
 - [Snippets](Snippets)
 - [Syntax Definitions](Syntax-Definitions)
