@@ -170,3 +170,14 @@ Usually you start by enabling Extended Mode
 either globally (`(?x)`) or within a group (`(?x:…)`).
 The latter is widely preferred for variables,
 while it doesn't matter what you choose for match values.
+
+
+#### YAML Macros
+
+The [YAML Macros][] package
+provides more advanced templating capabilities,
+for example to extend existing syntaxes
+by appending patterns to certain contexts only.
+It can be used together with this package.
+
+[YAML Macros]: https://github.com/Thom1729/YAML-Macros
