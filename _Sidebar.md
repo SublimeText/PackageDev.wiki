@@ -13,3 +13,4 @@ Resource-specific:
     - [Syntax Tests](Syntax-Tests)
     - [Legacy Syntax Definitions](Legacy-Syntax-Definitions) (for TextMate)
 - [Serialized Conversion](Serialized-Conversion)
+- [Themes](Themes)
