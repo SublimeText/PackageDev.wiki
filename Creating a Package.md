@@ -8,10 +8,10 @@ It will:
 1. Open a new ST window with that folder.
 1. Prompt for a resource file to be created.
 
-See the [Unofficial Documentation][undocs-packages]
+See the [Community Documentation][cdocs-packages]
 for explanations on what a package is
 
-[undocs-packages]: http://docs.sublimetext.info/en/latest/extensibility/packages.html
+[cdocs-packages]: https://docs.sublimetext.io/guide/extensibility/packages.html
 
 
 ## Creating Resource Files

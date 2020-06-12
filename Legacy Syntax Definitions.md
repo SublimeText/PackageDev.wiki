@@ -62,14 +62,14 @@ Remember that you need to build/convert any changes to the file
 before they can be used!
 
 For documentation,
-refer to [the unofficial documentation][undocs-syntax].
+refer to [the unofficial documentation][cdocs-syntax].
 
 For an example syntax definition in this format,
 see the [syntax definition for YAML-tmLanguage files itself][tmlanguage-syntax-yaml]
 and compare it to the converted `.tmLanuage` [equivalent][tmlanguage-syntax].
 
 
-[undocs-syntax]: http://docs.sublimetext.info/en/latest/extensibility/syntaxdefs.html
+[cdocs-syntax]: https://docs.sublimetext.io/reference/syntaxdefs_legacy.html
 [tmlanguage-syntax]: https://github.com/SublimeText/PackageDev/blob/master/Package/TextMate%20Syntax%20Definition%20(YAML)/TextMate%20Syntax%20Definition%20(YAML).tmLanguage
 [tmlanguage-syntax-yaml]: https://github.com/SublimeText/PackageDev/blob/master/Package/TextMate%20Syntax%20Definition%20(YAML)/TextMate%20Syntax%20Definition%20(YAML).YAML-tmLanguage
 
