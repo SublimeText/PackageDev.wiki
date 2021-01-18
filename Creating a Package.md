@@ -9,7 +9,7 @@ It will:
 1. Prompt for a resource file to be created.
 
 See the [Community Documentation][cdocs-packages]
-for explanations on what a package is
+for explanations on what a package is.
 
 [cdocs-packages]: https://docs.sublimetext.io/guide/extensibility/packages.html
 
