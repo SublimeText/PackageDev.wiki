@@ -12,9 +12,12 @@ Static and dynamic completions are provided for:
 - all keys, e.g. `opacity` and `rules`,
 - element class names and attributes
 - variable names
+    - in definitions, when extending or in a user override
+    - for usage
 
-![Image with many completions](images/theme_completions.gif)
+![GIF with many completions](images/theme_completions.gif)
 
+![Image with variable definition completions](images/theme-variable_definitions.png)
 
 ## Snippets
 

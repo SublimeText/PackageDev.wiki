@@ -13,9 +13,13 @@ Static and dynamic completions are provided for:
 
   ![Image with key completions](images/color_scheme-key_completions.gif)
 
-- variable names
+- variable names in usage
 
   ![Image with variable completions](images/color_scheme-var_completions.png)
+
+- variable definitions in user overrides
+
+  ![Image with variable completions](images/color_scheme-var_definition.png)
 
 - scope selectors
   (based on [scope naming conventions][conventions])
