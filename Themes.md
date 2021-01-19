@@ -14,6 +14,7 @@ Static and dynamic completions are provided for:
 - variable names
     - in definitions, when extending or in a user override
     - for usage
+- theme paths for the `extends` key
 
 ![GIF with many completions](images/theme_completions.gif)
 
