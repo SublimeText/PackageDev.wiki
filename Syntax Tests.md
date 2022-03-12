@@ -40,6 +40,15 @@ and automatically insert a scope selector.
 
 ![Animation with syntax test completions](images/syntax-test_completions.gif)
 
+# Syntax Test Generation
+
+Selecting *PackageDev: Generate Syntax Tests for Line*
+from the command palette
+or using <kbd>Ctrl</kbd>+<kbd>Enter</kbd>
+will generate syntax tests
+for all tokens and scope regions on the current line.
+
+<video src="images/syntax-test_generation.mp4"></video>
 
 # Syntax Test Linting
 
