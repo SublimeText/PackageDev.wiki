@@ -53,10 +53,7 @@ or using <kbd>Ctrl</kbd>+<kbd>Enter</kbd>
 will generate syntax tests
 for all tokens and scope regions on the current line.
 
-https://./images/syntax-test_generation.mp4
-
-https://user-images.githubusercontent.com/931051/158025254-ccaf1ac4-5995-4d90-bfb3-cd5ce5fa5e40.mp4
-
+![Animation of syntax test generation](images/syntax-test_generation.gif)
 
 
 # Syntax Test Linting
