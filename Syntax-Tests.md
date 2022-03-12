@@ -40,6 +40,11 @@ and automatically insert a scope selector.
 
 ![Animation with syntax test completions](images/syntax-test_completions.gif)
 
+With `syntax_test.suggest_asserted_prefix` enabled,
+the above show case would not include `meta.sequence.json` completions
+for any line following the first.
+
+
 # Syntax Test Generation
 
 Selecting *PackageDev: Generate Syntax Tests for Line*
