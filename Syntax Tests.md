@@ -48,7 +48,7 @@ or using <kbd>Ctrl</kbd>+<kbd>Enter</kbd>
 will generate syntax tests
 for all tokens and scope regions on the current line.
 
-<./images/syntax-test_generation.mp4>
+![Video of syntax test generation](images/syntax-test_generation.mp4)
 
 # Syntax Test Linting
 
