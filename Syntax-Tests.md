@@ -37,6 +37,7 @@ to jump to the next untested column
 and automatically insert a scope selector.
 
 <!-- I so wish Github accepted <video> tags … -->
+<!-- It supports videos in other user content areas now, but not the wiki … -->
 
 ![Animation with syntax test completions](images/syntax-test_completions.gif)
 
