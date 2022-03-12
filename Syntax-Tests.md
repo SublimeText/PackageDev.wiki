@@ -24,7 +24,7 @@ a scope selector to test against the specified columns.
 This only happens
 when pressing <kbd>^</kbd>
 on a line that does not have a syntax test already.
-(Also works for <kbd><-</kbd>.)
+(Also works for <kbd>\<-</kbd>.)
 You can extend the matched region
 by pressing <kbd>^</kbd> again.
 The selector will be reduced
